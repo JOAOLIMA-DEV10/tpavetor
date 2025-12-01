@@ -1,0 +1,14 @@
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\bin\Debug\tpavetormatrix.exe.config
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\bin\Debug\tpavetormatrix.exe
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\bin\Debug\tpavetormatrix.pdb
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.csproj.AssemblyReference.cache
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.Properties.Resources.resources
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.csproj.GenerateResource.cache
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.csproj.CoreCompileInputs.cache
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.exe
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.pdb
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.exe.config
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.frmquadrado.resources
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.frmnegativo.resources
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.frmcubo.resources
+C:\Users\1ds\source\repos\tpavetormatrix\tpavetormatrix\obj\Debug\tpavetormatrix.frmmenu.resources
